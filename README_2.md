@@ -40,9 +40,7 @@ Relasi: `Fact_Sales` terhubung one-to-many ke tiap tabel dimensi melalui `Date`,
 
 Dashboard di-publish melalui Power BI Service:
 
-🔗 **[Link Dashboard]** — *(isi link publish-to-web atau share link di sini)*
-
-> **Catatan:** Jika link mengarah ke `app.powerbi.com/groups/...`, tautan tersebut bersifat privat ke akun penulis dan tidak bisa diakses publik. Untuk demo publik, gunakan fitur **Publish to Web** di Power BI (File → Export → Publish to web) dan ganti link di atas dengan URL hasil publish tersebut.
+🔗 **[Link Dashboard]** — *https://app.powerbi.com/groups/me/reports/c7b53af0-626c-4624-98e7-54c7f45a1339/4b4a76445595e3196c75?experience=power-bi*
 
 ## Keterbatasan
 
